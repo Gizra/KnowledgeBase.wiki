@@ -4,29 +4,38 @@ This article explain the process to submit and an application to the iTunes App 
 
 ## Requirements
 
-- Create an account in a [iOS Developer](http://developer.apple.com/), the credential of this account will be use in the Create a certificate process. 
-- Create a XCode project an test the applciation.
-- Configure your application for distribution. [Apple adiciotnal info](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/ConfiguringYourApp/ConfiguringYourApp.html#//apple_ref/doc/uid/TP40012582-CH28-SW1)
-- Tools: [Provisioning Portal](http://developer.apple.com/ios/manage/overview/), XCode, Keychain Access utility and [iTunes Connect](http://itunesconnect.apple.com/).
+* Create an account in a [iOS Developer](http://developer.apple.com/), the credential of this account will be use in the Create a certificate process. 
+* Create a XCode project an test the applciation.
+* Configure your application for distribution. [Apple adiciotnal info](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/ConfiguringYourApp/ConfiguringYourApp.html#//apple_ref/doc/uid/TP40012582-CH28-SW1)
+* Tools: [Provisioning Portal](http://developer.apple.com/ios/manage/overview/), XCode, Keychain Access utility and [iTunes Connect](http://itunesconnect.apple.com/).
 
 ## Create unique App ID
 
-- Open the [Provisioning Portal.](http://developer.apple.com/ios/manage/overview/)
-- Select Identifier
-- Press "Add" button to create a new App id. [add image]
-- Complete the form. 
-- Open XCode project and select Target.
-- Write the Bundle Indentifier  [add image]
+* Open the [Provisioning Portal.](http://developer.apple.com/ios/manage/overview/)
+* Select Identifier
+* Press "Add" button to create a new App id. [add image]
+* Complete the form. 
+* Open XCode project and select Target.
+* Write the Bundle Indentifier. [add image]
 
 **Note**: The Bundle Indentifier (App ID + App ID suffix). example: com.gizra.publiceducation.newAppIdSuffix.
 
+## Create a secure Distribution Certificate
 
+* Open Keychain Access in your mac.
+* Open preferences.
+* Turn off OCSP and CRL options.
+* Select in the menu Keychain Access -> Certificate Assistant -> Request a Certificate From a Certificate Authority...
+* Fill User Email Address with the same email information of account iOS Developer.
+* Leave CA Email Address: in blank.
+* Select "Save to disk" and Let me specify key pair information. [add image]
 
+This save a certificate file in your computer.
 
+## Add certificate in Provisioning Portal
 
+* 
+ 
 
-
-
-
-
-## Create a certificate process
+**Note**: The Bundle Indentifier (App ID + App ID suffix). example: com.gizra.publiceducation.newAppIdSuffix.
+ 

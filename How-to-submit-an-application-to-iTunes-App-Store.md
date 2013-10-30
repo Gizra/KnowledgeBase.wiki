@@ -38,7 +38,7 @@ This save a request certificate file in your computer, with the extension .certS
 * Select Certificates.
 * Press "Add" button to create a new iOS Certificate. [add image]
 * Select "App Store and Ad Hoc" in the section Production. [add image]
-* Press Continue, because we already request the Certificate.
+* Press Continue to skip the information, because we already request the Certificate.
 * Select the request certificate file saved in your computer. example: CertificateSigningRequest.certSigningRequest [add image]
 * Select Continue to generate the certificate and download it.
 * Double click the certificate file (*.cer) and this install the certificate.
@@ -51,11 +51,17 @@ This save a request certificate file in your computer, with the extension .certS
 
 ** Note **: This file can be use, if need to reinstall the system or do the rest of the process in other computer, without repeat the certificate process. 
 
-## 
+## Create A Distribution Provisioning Profile
 
 * Open the [Provisioning Portal.](http://developer.apple.com/ios/manage/overview/)
-
-
+* Select Provision Profiles.
+* Press "Add" button to create a new Provisioning Profile. [add image]
+* Select "App Store" in the section Production. [add image]
+* Select App ID. [add image]
+* Select Certificate (iOS Distribution). [add image]
+* Write a name of your profile and generate.
+* Download and double click to install the Provisioning Profile.
+ 
 **Note**:
 
  

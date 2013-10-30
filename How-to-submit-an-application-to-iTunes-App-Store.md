@@ -1,5 +1,3 @@
-### How to submit an application to iTunes
-
 This article explain the process to submit and an application to the iTunes App Store. We assume that you already passed all the process of development an test your application.
 
 ## Requirements
@@ -86,4 +84,24 @@ _Configuration Target - Build Settings:_
 * Look for "Code Signing" -> "Code Signing Identify" -> "Release" -> "Any iOS SDK" and select the Certificate generated. (Must be associated to the Provisioning Profile) [add image]
 * Look for "Code Signing" -> "Provisioning Profile" and select the Provisioning Profile generated. [add image]
 * Look for "Deployment" -> "Skip install" and select "No". [add image]
+
+## Create an App in iTune Connect
+* Open the [iTunes Connect](http://itunesconnect.apple.com/) site.  [add image]
+* Select "Manage Your Application"
+* Select "Add new App"
+* Complete the form
   
+## Build and archive the application
+* Select in the menu "Product" -> "Scheme" -> "Edit Scheme".
+* Select "Archive".
+* Select "Build Configuration" to "Release" and press OK button.
+* Build the application selecting in the menu "Product" -> "Archive".
+
+**Note** This step archive the application and open the "Organizer" tool of XCode. 
+
+## Validate and Submit the application
+* Select the application archived in the "Organizer" of XCode.
+* Press button "Validate...".
+* Select credential generated for the application.
+* When the validate is complete, the application can be submitted press the "Distribute..." button..
+* The state of the validate and submit process could be checked in [iTunes Connect](http://itunesconnect.apple.com/) site.

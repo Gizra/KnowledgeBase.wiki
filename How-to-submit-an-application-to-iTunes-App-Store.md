@@ -13,7 +13,16 @@ This article explain the process to submit and an application to the iTunes App 
 
 - Open the [Provisioning Portal.](http://developer.apple.com/ios/manage/overview/)
 - Select Identifier
-- item
+- Press "Add" button to create a new App id. [add image]
+- Complete the form. 
+- Open XCode project and select Target.
+- Write the Bundle Indentifier  [add image]
+
+**Note**: The Bundle Indentifier (App ID + App ID suffix). example: com.gizra.publiceducation.newAppIdSuffix.
+
+
+
+
 
 
 

@@ -85,12 +85,13 @@ _Configuration Target - Build Settings:_
 * Look for "Code Signing" -> "Provisioning Profile" and select the Provisioning Profile generated. [add image]
 * Look for "Deployment" -> "Skip install" and select "No". [add image]
 
-## Create an App in iTune Connect
+## Create an App in iTunes Connect
 * Open the [iTunes Connect](http://itunesconnect.apple.com/) site.  [add image]
 * Select "Manage Your Application"
 * Select "Add new App"
 * Complete the information of the application.
-**Note** Select the Bundle ID 
+
+**Note** Must select the Bundle ID with the App ID Suffix created in "Create unique App ID" step.
   
 ## Build and archive the application
 * Select in the menu "Product" -> "Scheme" -> "Edit Scheme".

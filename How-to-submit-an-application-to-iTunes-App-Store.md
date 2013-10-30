@@ -30,7 +30,7 @@ This article explain the process to submit and an application to the iTunes App 
 * Leave CA Email Address: in blank.
 * Select "Save to disk" and Let me specify key pair information. [add image]
 
-This save a certificate file in your computer, with the extension .certSigningRequest.
+This save a request certificate file in your computer, with the extension .certSigningRequest.
 
 ## Add certificate to Provisioning Portal
 
@@ -39,11 +39,23 @@ This save a certificate file in your computer, with the extension .certSigningRe
 * Press "Add" button to create a new iOS Certificate. [add image]
 * Select "App Store and Ad Hoc" in the section Production. [add image]
 * Press Continue, because we already request the Certificate.
-* Select the certificate file saved in your computer. example: CertificateSigningRequest.certSigningRequest [add image]
-* Select Continue to generate the certificate and download it if you have a backup.
+* Select the request certificate file saved in your computer. example: CertificateSigningRequest.certSigningRequest [add image]
+* Select Continue to generate the certificate and download it.
+* Double click the certificate file (*.cer) and this install the certificate.
+
+## (Optional) Backup certificate  
+
+* Open Keychain Access. [add image]  
+* Select in the menu File -> Export Items...
+* Save the file (*.p12) on the disk.
+
+** Note **: This file can be use, if need to reinstall the system or do the rest of the process in other computer, without repeat the certificate process. 
+
+## 
+
+* Open the [Provisioning Portal.](http://developer.apple.com/ios/manage/overview/)
 
 
- 
+**Note**:
 
-**Note**: The Bundle Indentifier (App ID + App ID suffix). example: com.gizra.publiceducation.newAppIdSuffix.
  

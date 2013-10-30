@@ -64,12 +64,18 @@ This save a request certificate file in your computer, with the extension .certS
 
 ## Check Code Signing & Build Settings
 
+# Configuration Project:
 * Open XCode and select project and select tab "Build Settings". [add image]
-* Select in the search filter "All" and "Combined", and look for "Skip install" and select "Yes". [add image]
+* Select in the search filter "All" and "Combined".
+* Look for "Deployment" -> "Skip install" and select "Yes". [add image]
+
+# Configuration Target - General:
 * Select the target of your application and tab "General".
 * Check out you have define a valid "Bundle Identifier", this have to be App ID defined in the "Create unique App ID" step. **(must include the App ID Suffix)** example: com.gizra.publiceducation.1
 * Select Team. 
 **Note**: Select the account used to create the certificate. 
+
+# Configuration Target - Build Settings:
 * Select the tab "Build Settings".
 * Look for "Code Signing" -> "Code Signing Identify" -> "Release" -> "Any iOS SDK" and select the Certificate generated. (Must be associated to the Provisioning Profile) [add image]
 * Look for "Code Signing" -> "Provisioning Profile" and select the Provisioning Profile generated. [add image]

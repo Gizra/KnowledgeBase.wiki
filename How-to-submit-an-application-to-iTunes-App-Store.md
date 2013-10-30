@@ -49,7 +49,7 @@ This save a request certificate file in your computer, with the extension .certS
 * Select in the menu File -> Export Items...
 * Save the file (*.p12) on the disk.
 
-** Note **: This file can be use, if need to reinstall the system or do the rest of the process in other computer, without repeat the certificate process. 
+**Note**: This file can be use, if need to reinstall the system or do the rest of the process in other computer, without repeat the certificate process. 
 
 ## Create A Distribution Provisioning Profile
 
@@ -62,6 +62,19 @@ This save a request certificate file in your computer, with the extension .certS
 * Write a name of your profile and generate.
 * Download and double click to install the Provisioning Profile.
 
-**Note**:
+## Check Code Signing & Build Settings
 
+* Open XCode and select project and select tab "Build Settings". [add image]
+* Select in the search filter "All" and "Combined", and look for "Skip install" and select "Yes". [add image]
+* Select the target of your application and tab "General".
+* Check out you have define a valid "Bundle Identifier", this have to be App ID defined in the "Create unique App ID" step. **(must include the App ID Suffix)** example: com.gizra.publiceducation.1
+* Select Team. 
+**Note**: Select the account used to create the certificate. 
+* Select the tab "Build Settings".
+* Look for "Code Signing" -> "Code Signing Identify" -> "Release" -> "Any iOS SDK" and select the Certificate generated. (Must be associated to the Provisioning Profile) [add image]
+* Look for "Code Signing" -> "Provisioning Profile" and select the Provisioning Profile generated. [add image]
+* Look for "Deployment" -> "Skip install" and select "No". [add image]
+  
+ 
+Open XCode project and select Target.
  

@@ -89,7 +89,8 @@ _Configuration Target - Build Settings:_
 * Open the [iTunes Connect](http://itunesconnect.apple.com/) site.  [add image]
 * Select "Manage Your Application"
 * Select "Add new App"
-* Complete the form
+* Complete the information of the application.
+**Note** Select the Bundle ID 
   
 ## Build and archive the application
 * Select in the menu "Product" -> "Scheme" -> "Edit Scheme".
@@ -105,3 +106,7 @@ _Configuration Target - Build Settings:_
 * Select credential generated for the application.
 * When the validate is complete, the application can be submitted press the "Distribute..." button..
 * The state of the validate and submit process could be checked in [iTunes Connect](http://itunesconnect.apple.com/) site.
+
+## Resolve Issues 
+You can check the official documentation of Apple to solve issues in the build and submit process
+https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/Troubleshooting/Troubleshooting.html#//apple_ref/doc/uid/TP40012582-CH5-SW2

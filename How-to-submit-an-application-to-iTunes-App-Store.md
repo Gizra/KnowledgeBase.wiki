@@ -91,13 +91,14 @@ _Configuration Target - Build Settings:_
 * Select "Add new App"
 * Complete the information of the application.
 
-**Note** Must select the Bundle ID with the App ID Suffix created in "Create unique App ID" step.
+**Note** Must select the **_Bundle ID with the App ID Suffix_** created in "Create unique App ID" step.
   
 ## Build and archive the application
 * Select in the menu "Product" -> "Scheme" -> "Edit Scheme".
 * Select "Archive".
 * Select "Build Configuration" to "Release" and press OK button.
 * Build the application selecting in the menu "Product" -> "Archive".
+![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/build_and_archive_app.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/build_and_archive_app.png)
 
 **Note** This step archive the application and open the "Organizer" tool of XCode. 
 

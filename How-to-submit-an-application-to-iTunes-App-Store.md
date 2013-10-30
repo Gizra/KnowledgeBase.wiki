@@ -61,7 +61,7 @@ This save a request certificate file in your computer, with the extension .certS
 * Select Certificate (iOS Distribution). [add image]
 * Write a name of your profile and generate.
 * Download and double click to install the Provisioning Profile.
- 
+
 **Note**:
 
  

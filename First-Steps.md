@@ -1,6 +1,8 @@
 Installing git
-`sudo apt-get install git
-sudo apt-get install git-cola`
+```
+sudo apt-get install git
+sudo apt-get install git-cola
+```
 
 Installing php server
 `sudo apt-get install mysql-server mysql-client

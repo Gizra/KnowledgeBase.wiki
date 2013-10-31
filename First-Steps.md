@@ -1,0 +1,57 @@
+Installing git
+`sudo apt-get install git
+sudo apt-get install git-cola`
+
+Installing php server
+`sudo apt-get install mysql-server mysql-client
+sudo apt-get install apache2
+sudo apt-get install php5 libapache2-mod-php5
+sudo apt-get install php5-mysql php5-curl php5-gd php5-idn php-pear php5-imagick php5-imap php5-mcrypt php5-memcache php5-ming php5-ps php5-pspell php5-recode php5-snmp php5-sqlite php5-tidy php5-xmlrpc php5-xsl
+sudo service apache2 restart
+sudo apt-get install phpmyadmin
+sudo ln -s /etc/phpmyadmin/apache.conf /etc/apache2/conf.d/phpmyadmin.conf
+sudo /etc/init.d/apache2 reload`
+
+Install jdk for php storm
+`sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer`
+
+PHP storm
+[http://www.jetbrains.com/phpstorm/](http://www.jetbrains.com/phpstorm/)
+
+PHP storm settings files
+After installing php storm use [these settings](https://docs.google.com/file/d/0B_6QRgJK078kUGdVRzB5TXNQdm8/edit?usp=sharing).
+
+Install drush
+`sudo apt-get install php-pear
+sudo pear channel-discover pear.drush.org
+sudo pear install drush/drush
+cd /usr/share/php/drush/lib
+sudo wget http://download.pear.php.net/package/Console_Table-1.1.3.tgz
+sudo tar -zxvf Console_Table-1.1.3.tgz`
+
+Creating a php mail server
+`sudo pear install mail
+sudo pear install Net_SMTP
+sudo pear install Auth_SASL
+sudo pear install mail_mime
+sudo apt-get install postfix`
+
+##SSH key
+`ssh-keygen -t rsa`
+For more reference
+[https://help.github.com/articles/generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys)
+
+##Clean URL
+`sudo a2enmod rewrite
+sudo gedit /etc/apache2/apache2.conf`
+Add in the end of the file
+`<Directory /var/www/*>
+  AllowOverride All
+</Directory>
+AccessFileName .htaccess`
+
+##Install compass for SASS
+`sudo apt-get install ruby rubygems
+sudo  gem install compass`

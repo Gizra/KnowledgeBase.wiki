@@ -28,7 +28,8 @@ sudo apt-get install oracle-java8-installer
 
 ##PHP storm
 Download from [here](http://www.jetbrains.com/phpstorm/).
-After installing php storm use [these settings](https://docs.google.com/file/d/0B_6QRgJK078kUGdVRzB5TXNQdm8/edit?usp=sharing).
+
+After installing PHP storm use [these settings](https://docs.google.com/file/d/0B_6QRgJK078kUGdVRzB5TXNQdm8/edit?usp=sharing).
 
 ##Install drush
 ```

@@ -73,5 +73,5 @@ AccessFileName .htaccess
 ##Install compass for SASS
 ```
 sudo apt-get install ruby rubygems
-sudo  gem install compass
+sudo gem install compass
 ```

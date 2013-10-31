@@ -1,3 +1,6 @@
+This article provides steps for configuring ubuntu so it will be ready for developing.
+The codes provided below are to be used inside the Terminal.
+
 ##Installing git
 ```
 sudo apt-get install git

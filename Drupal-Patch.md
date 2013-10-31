@@ -1,17 +1,26 @@
-##Creating a new patch
-Clone git repo of module into a clean Drupal installation.
-Create a new branch
+##Create a new patch
+* Clone git repo of module into a clean Drupal installation.
+* Create a new branch:
 ```
 git checkout -b <branch name>
 ```
-Make change in code.
-Commit changes
+* Make change in code.
+* Commit changes:
+```
 git commit -am "fix"
-Create Patch file
- git diff 7.x-1.x <new branch name> > 974338-node-notify-mailalert-17.patch
-patch file name format : <issue#>-<description>-<comment#>.patch
+```
+* Create Patch file:
+```
+git diff <original branch name> <new branch name> **>** <patch file name>
+```
+Original branch name is usually the module's version.
+Patch file name format : <issue#>-<description>-<comment#>.patch
+For example:
+```
+git diff 7.x-1.x fix-alert > 974338-node-notify-mailalert-17.patch
+```
 
-##APPLY PATCH
+##Apply a patch
 ```
 git apply <path file>
 ```

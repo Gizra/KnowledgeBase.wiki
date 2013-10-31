@@ -54,7 +54,7 @@ sudo apt-get install postfix
 ```
 ssh-keygen -t rsa
 ```
-For more reference
+For more reference see
 [https://help.github.com/articles/generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys)
 
 ##Clean URL

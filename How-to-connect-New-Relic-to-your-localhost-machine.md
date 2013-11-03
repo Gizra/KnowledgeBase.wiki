@@ -21,8 +21,8 @@ Open your newrelic.ini file(you can locate the file full path using the phpinfo(
 
 Set the value of the variable newrelic.license to your license key you saved before.
 
-# Useage
-The use is pretty much strait forward. When clicking on Application you'll see your servers:
+# Usage
+When clicking on Application you'll see your servers:
 
 ![Application list](https://raw.github.com/Gizra/KnowledgeBase/master/New%20relic%20photos/Application%20list.png)
 

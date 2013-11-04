@@ -62,5 +62,3 @@ The user invited to test, could check the TestFlight [Tutorial to register and a
 ![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/13.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/13.png)
 
 * Check in the list the new Beta Tester, and click "Update and Notify". 
-
-![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/14.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/14.png)

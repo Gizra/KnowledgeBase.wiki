@@ -11,7 +11,7 @@
 
 
 ### Get the device UDID of the beta tester. 
-The user invited to test, could check the TestFlight [Tutorial to register and add the device.](https://github.com/Gizra/KnowledgeBase/wiki/How-to-submit-an-application-to-iTunes-App-Store)
+The user invited to test, could check the TestFlight [Tutorial to register and add the device.](http://help.testflightapp.com/customer/portal/articles/829600-how-do-i-connect-my-device-to-my-account-)
 
 * Open [TestFlight site.](https://testflightapp.com)
 * Select in the menu "People" then "All teammate".

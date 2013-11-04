@@ -1,3 +1,5 @@
+testflightapp.com
+
 ### Send Invitation.
 * Open [TestFlight site,](https://testflightapp.com) and access with you account information.
 * Click **+** symbol in the upper right conner, and select "Invite Teammate".

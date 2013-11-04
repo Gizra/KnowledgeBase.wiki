@@ -57,9 +57,10 @@ The user invited to test, could check the TestFlight [Tutorial to register and a
 * Click button "Update Profile"
 ![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/12.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/12.png)
 
+* Upload Provisioning Profiles file downloaded. 
 
 ![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/13.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/13.png)
 
-![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/14.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/14.png)
+* Check in the list the new Beta Tester, and click "Update and Notify". 
 
-![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/15.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/15.png)
+![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/14.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/14.png)

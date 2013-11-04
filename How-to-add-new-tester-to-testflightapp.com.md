@@ -52,7 +52,7 @@ The user invited to test, could check the TestFlight [Tutorial to register and a
 
 ### Update Provisioning Profile in TestFlight.
 * Open [TestFlight site,](https://testflightapp.com) and access with you account information.
-* Select in the menu "Application" then "Lastest Build".
+* Select in the menu "Apps" then "Lastest Build".
 * Select "Permissions" in Settings. 
 * Click button "Update Profile"
 ![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/12.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/12.png)
@@ -61,4 +61,4 @@ The user invited to test, could check the TestFlight [Tutorial to register and a
 
 ![https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/13.png](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/testflight/13.png)
 
-* Check in the list the new Beta Tester, and click "Update and Notify". 
+* Check in the list "Teammates in the Provisioning Profile" the new Beta Tester, and click "Update and Notify". 

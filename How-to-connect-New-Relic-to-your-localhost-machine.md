@@ -7,6 +7,8 @@ Download New relic PHP agent from [here](http://download.newrelic.com/php_agent/
 
 Check the path of the your php folder using the command `which php`
 
+Copy your license from your account.
+
 # Installation
 Go to the folder you extracted the php agent to. Type the next command `sudo NR_INSTALL_PHPLIST=<your php path> ./newrelic-install` and go through the installation.
 
@@ -16,6 +18,7 @@ Restart your apache server.
 Log in to your new relic dashboard and get your license key.
 
 Open your newrelic.ini file(you can locate the file full path using the phpinfo()):
+* on Mac look for new-relic in php info to test installation.
 
 ![PHP info](https://raw.github.com/Gizra/KnowledgeBase/master/New%20relic%20photos/phpinfo.png)
 

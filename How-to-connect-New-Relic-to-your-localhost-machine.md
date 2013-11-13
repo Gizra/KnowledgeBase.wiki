@@ -11,7 +11,9 @@ Copy your license from your account.
 
 # Installation
 Go to the folder you extracted the php agent to. Type the next command `sudo NR_INSTALL_PHPLIST=<your php path> ./newrelic-install` and go through the installation.
+
 example: sudo NR_INSTALL_PHPLIST=/Applications/MAMP/bin/php/php5.3.20/bin ./newrelic-install 
+
 Restart your apache server.
 
 # Settings

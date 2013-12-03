@@ -1,1 +1,1 @@
-* http://realize.be/installing-xhprof-mac-homebrew
+* xhprof http://danieldvork.in/xhprof-vs-xdebug-apache-osx/

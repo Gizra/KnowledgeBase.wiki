@@ -9,8 +9,12 @@ php composer.phar install
  
 On MAC:
  
+```
  curl -sk https://getcomposer.org/installer | php
+```
+```
  php composer.phar install
+```
 
 #Setting up behat
 You need to create a new alias for your site. Copy the file aliases.drushrc.php from the behat directory to your drush directory, usually ~/.drush. The file need to be changed according to local environment:

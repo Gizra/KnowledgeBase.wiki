@@ -1,7 +1,11 @@
 #Install on local machine
 Go to your behat directory(i.e openscholar/behat)
-```curl -s https://getcomposer.org/installer | php```
-```php composer.phar install```
+```
+curl -s https://getcomposer.org/installer | php
+```
+```
+php composer.phar install
+```
  
 On MAC:
  

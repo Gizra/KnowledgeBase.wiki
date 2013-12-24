@@ -3,5 +3,4 @@ It is similar to the OSX [Skitch](http://evernote.com/skitch/) app, but it is op
 
 ### **Installation**:
 `sudo add-apt-repository ppa:shutter/ppa
-
 sudo apt-get update && sudo apt-get install shutter`

@@ -15,6 +15,10 @@ Out of the box, Ubuntu comes with Unity, and does not work nicely with gnome-sty
 sudo aptitude install compizconfig-settings-manager
 ```
 
-2. open CompizConfig and set both gnome compatibility and d-bus on:
+2. Open CompizConfig and set both gnome compatibility and d-bus on:
 ![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/compiz1.png)
 ![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/compiz2.png)
+
+3. There is no simple way to import settings, so they need to be configured manually. Open Shutter, get into preferences, and set several values as seen:
+![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/shutter1.png)
+![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/shutter2.png)

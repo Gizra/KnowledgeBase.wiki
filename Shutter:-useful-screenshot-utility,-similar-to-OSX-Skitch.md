@@ -7,3 +7,6 @@ It is similar to the OSX [Skitch](http://evernote.com/skitch/) app, but it is op
 sudo add-apt-repository ppa:shutter/ppa
 sudo apt-get update && sudo apt-get install shutter
 ```
+### **Configuration**:
+Out of the box, Ubuntu comes with Unity, and does not work nicely with gnome-style tools such as Shutter. In order to make it work, we need to configure it correctly.
+1. Install 

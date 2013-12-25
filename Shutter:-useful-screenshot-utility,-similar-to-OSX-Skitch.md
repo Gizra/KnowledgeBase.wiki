@@ -20,5 +20,6 @@ sudo aptitude install compizconfig-settings-manager
 ![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/compiz2.png)
 
 3. There is no simple way to import settings, so they need to be configured manually. Open Shutter, get into preferences, and set several values as seen:
+
 ![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/shutter1.png)
 ![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/shutter2.png)

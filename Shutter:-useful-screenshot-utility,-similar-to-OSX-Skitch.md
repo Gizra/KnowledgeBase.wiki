@@ -17,3 +17,4 @@ sudo aptitude install compizconfig-settings-manager
 
 2. open CompizConfig and set both gnome compatibility and d-bus on:
 ![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/compiz1.png)
+![](https://raw.github.com/Gizra/KnowledgeBase/master/assets/images/shutter/compiz2.png)

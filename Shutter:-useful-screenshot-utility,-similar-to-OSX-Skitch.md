@@ -9,4 +9,8 @@ sudo apt-get update && sudo apt-get install shutter
 ```
 ### **Configuration**:
 Out of the box, Ubuntu comes with Unity, and does not work nicely with gnome-style tools such as Shutter. In order to make it work, we need to configure it correctly.
-1. Install 
+
+1. Install Compiz Config Settings Manager
+```
+sudo aptitude install compizconfig-settings-manager
+```

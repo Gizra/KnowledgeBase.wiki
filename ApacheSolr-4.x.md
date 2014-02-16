@@ -1,0 +1,20 @@
+If you are trying to run apachesolr
+using the config files from apachesolr module
+and you're getting the error:
+```
+solr could not load config for solrconfig.xml
+```
+And the error appears even though the file exists in the directory and it looks good and the right permissions are set...
+
+The solution is:
+* Edit the file ``solrconfig.xml``.
+* Search for the string ``indexConfig``.
+* You should see that three params are duplicated in the ``indexConfig`` section.
+* Remove the duplicate lines so they will only appear once in the file:
+```
+<useCompoundFile>false</useCompoundFile>
+<ramBufferSizeMB>32</ramBufferSizeMB>
+<mergeFactor>10</mergeFactor>
+```
+
+After doing that, make sure you estart apachesolr and clearcache in drupal. Now it works!

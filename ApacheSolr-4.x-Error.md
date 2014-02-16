@@ -17,4 +17,4 @@ The solution is:
 <mergeFactor>10</mergeFactor>
 ```
 
-After doing that, make sure you estart apachesolr and clearcache in drupal. Now it works!
+After doing that, make sure you restart apachesolr and clearcache in drupal. Now it works!

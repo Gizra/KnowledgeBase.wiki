@@ -2,7 +2,14 @@
 Download the latest version of apache solr from http://lucene.apache.org/solr/ <br>
 Download the contrib module of apache solr from https://drupal.org/project/apachesolr <br>
 Extract the apache solr to an easy to remember location(The home folder can be a good idea). <br>
-
+We called that **APACHE_SOLR_FOLDER**
+**Install**<br>
+n the cotrib module you downloaded there is a folder called solr-conf. In the folder there a folder for the version of apache: We need the files from solr-4.x. <br>
+**List of needed files:**<br>
+* solrconfig.xml
+* schema.xml
+* protwords.txt
+Copy those files to APACHE_SOLR_FOLDER/example/solr/collection1/conf
 
 If you are trying to run apachesolr
 using the config files from apachesolr module

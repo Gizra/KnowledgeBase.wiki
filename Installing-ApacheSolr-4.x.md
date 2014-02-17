@@ -1,12 +1,12 @@
-**Needed components**  
+**Needed components:**  
 Download the latest version of apache solr from http://lucene.apache.org/solr/  
 Download the contrib module of apache solr from https://drupal.org/project/apachesolr  
 Extract the apache solr to an easy to remember location(The home folder can be a good idea).  
 We called that **APACHE_SOLR_FOLDER**
 ***
 
-**Install**  
-In the cotrib module you downloaded there is a folder called solr-conf.  
+**Installation process:**  
+In the cotribe module you downloaded there is a folder called solr-conf.  
 In the folder there is a folder for the version of apache solr:  
 We need the files from solr-4.x.  
 This are the needed files:
@@ -19,9 +19,31 @@ protwords.txt
 Copy those files to APACHE_SOLR_FOLDER/example/solr/collection1/conf
 ```
 ***
-**Running**
+**Running:**  
+Go to APACHE_SOLR_FOLDER/example and run the next command (This will run the server):
+```
+java -jar start.jar
+```  
+In order to access the server you should visit the following address:  
+```
+http://localhost:8983/solr/admin/
+```
+***  
 
-**Fix - apache solr error**  
+**Indexing:**  
+Using the drush command:
+```
+drush solr-index
+```  
+Using the ui of apachesolr contrib module:
+```
+go to admin/config/search/apachesolr/settings/solr/index
+```  
+1. Click on Delete the Search & Solr index for delete all the content.
+2. Click on Index all queued content.
+
+***
+**Fix - apache solr error:**  
 If you are trying to run apachesolr
 using the config files from apachesolr module
 and you're getting the error:

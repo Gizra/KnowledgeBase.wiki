@@ -20,7 +20,7 @@ Copy those files to APACHE_SOLR_FOLDER/example/solr/collection1/conf
 ```
 ***
 **Running:**  
-Go to APACHE_SOLR_FOLDER/example and run the next command (This will run the server):
+Go to APACHE_SOLR_FOLDER/example and run the next command (this will run the server):
 ```
 java -jar start.jar
 ```  

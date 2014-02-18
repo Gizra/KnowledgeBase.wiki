@@ -8,7 +8,7 @@ We called that **APACHE_SOLR_FOLDER**
 **Installation process:**  
 In the contrib module you downloaded there is a folder named ``solr-conf``. In this folder there is a folder for each version of apache solr,
 in our case we will use ``solr-4.x``.  
-Copy all files from ``APACHESOLR_MODULE/solr-conf/solr-4.x`` to ``YOUR_APACHE_SOLR_FOLDER/example/solr/collection1/conf``
+Copy all files from ``APACHESOLR_MODULE/solr-conf/solr-4.x`` to ``YOUR_APACHE_SOLR_FOLDER/example/solr/collection1/conf``.
 
 ***
 **Running:**  

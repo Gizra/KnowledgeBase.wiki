@@ -9,11 +9,7 @@ We called that **APACHE_SOLR_FOLDER**
 In the cotribe module you downloaded there is a folder called solr-conf.  
 In the folder there is a folder for the version of apache solr:  
 We need the files from solr-4.x.  
-This are the needed files:
-```
-solrconfig.xml  
-schema.xml  
-protwords.txt
+Please copy all files
 ```
 ```
 Copy those files to APACHE_SOLR_FOLDER/example/solr/collection1/conf

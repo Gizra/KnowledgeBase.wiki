@@ -23,7 +23,8 @@ Copy those files to APACHE_SOLR_FOLDER/example/solr/collection1/conf
 Go to APACHE_SOLR_FOLDER/example and run the next command (this will run the server):
 ```
 java -jar start.jar
-```  
+```
+** If you run in to an error then look at the bottom of the document at the Fix - apache solr error:** 
 In order to access the server you should visit the following address:  
 ```
 http://localhost:8983/solr/admin/

@@ -6,13 +6,11 @@ We called that **APACHE_SOLR_FOLDER**
 ***
 
 **Installation process:**  
-In the cotribe module you downloaded there is a folder called solr-conf.  
-In the folder there is a folder for the version of apache solr:  
-We need the files from solr-4.x.  
-Please copy all files
+In the contrib module you downloaded there is a folder called solr-conf.  
+In the folder there is a folder for each version of apache solr,
+in our case we will use ``solr-4.x``.  
+Copy all files from ``APACHESOLR_MODULE/solr-conf/solr-4.x`` to ``YOUR_APACHE_SOLR_FOLDER/example/solr/collection1/conf``
 
-Copy those files to APACHE_SOLR_FOLDER/example/solr/collection1/conf
-```
 ***
 **Running:**  
 Go to APACHE_SOLR_FOLDER/example and run the next command (this will run the server):

@@ -24,8 +24,10 @@ Go to APACHE_SOLR_FOLDER/example and run the next command (this will run the ser
 ```
 java -jar start.jar
 ```
-** If you run in to an error then look at the bottom of the document at the Fix - apache solr error:** 
+
 In order to access the server you should visit the following address:  
+
+**If you run in to an error then look at the bottom of the document at the Fix - apache solr error**
 ```
 http://localhost:8983/solr/admin/
 ```

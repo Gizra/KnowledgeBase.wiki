@@ -2,6 +2,7 @@
 * phpstorm from web site.
 * http://brew.sh/ -> ``ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"``
 * MAMP -> ``http://www.mamp.info/en/downloads/``
+* Drush - Clone from github into /.drush 
 * Github ssh -> ``ssh-keygen -t rsa -C "your_email@example.com"``
 * Git auto complete http://railslove.com/blog/2011/11/25/git-autocomplete-in-bash-on-a-mac
 ``curl https://raw.github.com/git/git/master/contrib/completion/git-completion.bash -o ~/.git-completion.bash``

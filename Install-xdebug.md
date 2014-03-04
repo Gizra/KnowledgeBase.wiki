@@ -14,6 +14,9 @@ running: find "/tmp/pear/temp/pear-build-rootAEFhBM/install-xdebug-2.2.4" | xarg
 3938415   4 drwxr-xr-x 2 root root   4096 Mar  4 09:09 /tmp/pear/temp/pear-build-rootAEFhBM/install-xdebug-2.2.4/usr/lib/php5/20090626
 3938416 808 -rwxr-xr-x 1 root root 825487 Mar  4 09:09 /tmp/pear/temp/pear-build-rootAEFhBM/install-xdebug-2.2.4/usr/lib/php5/20090626/xdebug.so
 
+
+Build process completed successfully
+Installing '/usr/lib/php5/20090626/xdebug.so'
 ```
 
 You'll need the path of the xdebug.so which is /tmp/pear/temp/pear-build-rootAEFhBM/install-xdebug-2.2.4/usr/lib/php5/20090626/xdebug.so.
@@ -21,7 +24,11 @@ You'll need the path of the xdebug.so which is /tmp/pear/temp/pear-build-rootAEF
 Edit you php.ini field and the next code:
 ```
 [zend_extension]
-zend_extension="/tmp/pear/temp/pear-build-rootAEFhBM/install-xdebug-2.2.4/usr/lib/php5/20090626/xdebug.so"
+zend_extension="/usr/lib/php5/20090626/xdebug.so"
+xdebug.remote_enable=1
+xdebug.remote_port=9000
+xdebug.profiler_enable=1
+xdebug.profiler_output_dir="/tmp"
 ```
 
 Restart your apache and you have xDebug install.

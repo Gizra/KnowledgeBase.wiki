@@ -1,6 +1,8 @@
 INSTALL DEPENDENCIES
 ```
 apt-get install php5-dev
+sudo pecl config-set preferred_state beta
+sudo pecl install xhprof
 ```
 
 DOWNLOAD XHPROF SOURCE

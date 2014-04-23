@@ -1,6 +1,6 @@
 ### Adding a watcher
 
-In order to work with SASS we need to add a "watcher", which will automatically compile SASS files into CSS files.
+In order to work with SASS we need to add a "watcher", which will automatically compile SCSS files into CSS files.
 
 That's how it's done using PhpStorm:
 

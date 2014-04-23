@@ -7,7 +7,7 @@ That's how it's done using PhpStorm:
 * In PhpStorm go to: File -> Settings.
 * On the list, choose "File Watchers".
 * Click on the green plus sign "+", and choose "SCSS".
-* Replace the content of the "Arguments" field with the following code
+* Replace the content of the "Arguments" field with the following code:
 ```
 --no-cache --update $FileName$:../css/$FileNameWithoutExtension$.css
 ```

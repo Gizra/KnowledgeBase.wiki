@@ -1,0 +1,16 @@
+# SASS with PhpStorm
+### Adding a watcher
+
+In order to work with SASS we need to add a "watcher", which will automatically compile SASS files into CSS files.
+
+That's how it's done using PhpStorm:
+
+* In PhpStorm go to: File -> Settings.
+* On the list, choose "File Watchers".
+* Click on the green plus sign "+", and choose "SCSS".
+* Replace the content of the "Arguments" field with the following code
+```
+--no-cache --update $FileName$:../css/$FileNameWithoutExtension$.css
+```
+* Press "OK", then press "Apply" and "OK". 
+* That's it! :)

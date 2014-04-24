@@ -14,7 +14,7 @@ If there are currently no scss files in your Drupal project and you're the first
 * Now the watcher has been created, but we still need to configure it...
 * Go to: File -> Settings.
 * On the list, choose "File Watchers".
-* Click on the green plus sign "+", and choose "SCSS".
+* Double-click on SCSS.
 * Replace the content of the "Arguments" field with the following code:
 ```
 --no-cache --update $FileName$:../css/$FileNameWithoutExtension$.css

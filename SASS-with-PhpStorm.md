@@ -3,7 +3,7 @@ In order to work with SASS we need to add a "watcher", which will automatically 
 That's how it's done using PhpStorm:
 
 ### Preparation
-If there are currently no scss files in your Drupal project and you're the first to add scss to the website, you need to follow the preparation steps before adding a watcher. If there are already scss files in the project, skip to "Add a watcher".
+If there are currently no scss files in your Drupal project and you're the first to add scss to the website, you need to follow the preparation steps before adding a watcher. If there are already scss files in the project, skip to the "Adding a watcher" section.
 * First you need to find your custom theme directory, for example ``themes/custom/bootstrap_subtheme``.
 * Add the directories ``css`` and ``scss`` to your theme directory, for example ``themes/custom/bootstrap_subtheme/css`` and ``themes/custom/bootstrap_subtheme/scss``.
 * In the ``scss`` directory you created, add the file ``style.scss`` (You don't have to write anything in it).

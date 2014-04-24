@@ -19,5 +19,5 @@ If there are currently no scss files in your Drupal project and you're the first
 ```
 --no-cache --update $FileName$:../css/$FileNameWithoutExtension$.css
 ```
-* Press "OK", then press "Apply" and "OK". 
+* Press "OK", then press "Apply" and "OK". That's it! :)
 

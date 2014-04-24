@@ -1,4 +1,3 @@
-
 In order to work with SASS we need to add a "watcher", which will automatically compile SCSS files into CSS files.
 
 That's how it's done using PhpStorm:
@@ -10,14 +9,15 @@ If there are currently no scss files in your Drupal project and you're the first
 * In the ``scss`` directory you created, add the file ``style.scss`` (You don't have to write anything in it).
 
 ### Adding a watcher
-* In PhpStorm go to: File -> Settings.
+* Using PhpStorm, open the file ``style.scss`` which should be located in ``themes/custom/YOUR_THEME/scss``.
+* On the top you will see a green message saying ``File watcher 'SCSS' is available for this file``, click on the link "Add watcher".
+* Now the watcher has been created, but we still need to configure it...
+* Go to: File -> Settings.
 * On the list, choose "File Watchers".
 * Click on the green plus sign "+", and choose "SCSS".
 * Replace the content of the "Arguments" field with the following code:
 ```
 --no-cache --update $FileName$:../css/$FileNameWithoutExtension$.css
 ```
-* Are all the other fields **empty**? If so, fill them too as shown [here](https://www.evernote.com/shard/s206/sh/a2b6cbcb-2da9-487b-9fb2-7fa517a8ffe4/090fca2aa4ed89f762cf42f239b20e8c). (This happens sometimes)
 * Press "OK", then press "Apply" and "OK". 
-* That's it! :)
 

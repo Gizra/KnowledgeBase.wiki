@@ -60,7 +60,7 @@ For more reference see
 ##Clean URL
 ```
 sudo a2enmod rewrite
-sudo gedit /etc/apache2/apache2.conf`
+sudo gedit /etc/apache2/apache2.conf
 ```
 Add in the end of the file
 ```

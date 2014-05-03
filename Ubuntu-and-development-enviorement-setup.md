@@ -71,6 +71,7 @@ AccessFileName .htaccess
 ```
 
 ##Install compass for SASS
+* If package is missing ```rubygems``` Download using this [instructions](http://rubygems.org/pages/download#formats)
 ```
 sudo apt-get install ruby-full build-essential
 sudo apt-get install rubygems

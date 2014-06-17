@@ -69,7 +69,8 @@ Add in the end of the file
 </Directory>
 AccessFileName .htaccess
 ```
-
+sudo service apache2 restart
+```
 ##Install compass for SASS
 * If package is missing ```rubygems``` Download using this [instructions](http://rubygems.org/pages/download#formats)
 ```

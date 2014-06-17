@@ -69,6 +69,7 @@ Add in the end of the file
 </Directory>
 AccessFileName .htaccess
 ```
+```
 sudo service apache2 restart
 ```
 ##Install compass for SASS

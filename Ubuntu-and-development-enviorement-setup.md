@@ -79,3 +79,12 @@ sudo apt-get install ruby-full build-essential
 sudo apt-get install rubygems
 sudo gem install sass
 ```
+
+##Install npm && bower && jekyll
+* If package is missing ```nodejs``` Download using this [instructions](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#body)
+```
+sudo gem install bundler
+sudo apt-get install npm
+gem install bundler
+npm install -g generator-jekyllrb
+```

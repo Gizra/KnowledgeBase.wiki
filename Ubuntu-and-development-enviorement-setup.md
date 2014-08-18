@@ -86,5 +86,6 @@ sudo gem install sass
 sudo gem install bundler
 sudo apt-get install npm
 gem install bundler
+sudo gem install jekyll
 npm install -g generator-jekyllrb
 ```

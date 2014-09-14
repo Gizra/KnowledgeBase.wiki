@@ -3,3 +3,4 @@
 * Travis on pantheon - https://gist.github.com/iamEAP/8855842
 * Regex test regex101.com
 * Responsive checker http://re-view.emmet.io/
+* Spinners http://fortawesome.github.io/Font-Awesome/examples/#spinning

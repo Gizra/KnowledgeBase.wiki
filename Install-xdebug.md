@@ -19,7 +19,9 @@ Build process completed successfully
 Installing '/usr/lib/php5/20090626/xdebug.so'
 ```
 
-You'll need the path of the xdebug.so which is /tmp/pear/temp/pear-build-rootAEFhBM/install-xdebug-2.2.4/usr/lib/php5/20090626/xdebug.so.
+You'll need the path of the xdebug.so   
+which is the path at the end of the log file:   
+example: ``` Installing '/usr/lib/php5/20090626/xdebug.so'```
 
 Edit you php.ini field and the next code:
 ```

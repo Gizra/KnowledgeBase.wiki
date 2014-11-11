@@ -1,12 +1,19 @@
 First install phantomJs.
 
-* Install phantomJs on local machine.
+## Install phantomJs on local machine.
+* (linux) 
 ```
 sudo apt-get update
 sudo apt-get install build-essential chrpath git-core libssl-dev libfontconfig1-dev libxft-dev
 sudo apt-get install phantomjs
 ```
 
+* (mac - with brew) 
+```
+brew update && brew install phantomjs
+```
+
+## Use phantomJs.
 * Activate phantomJs from the terminal in a new tab (This should be kept running with the behat testing).
 ```
 phantomjs --webdriver=8643

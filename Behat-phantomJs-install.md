@@ -37,6 +37,35 @@ curl http://getcomposer.org/installer | php
 sudo apt-get install curl
 ```
 
+* Add the following dependencies to your ``composer.json``
+```json
+{
+  "require": {
+    "drupal/drupal-extension": "v0.1.5",
+    "behat/behat": "2.5.*@stable",
+    "behat/mink": "1.5.*@stable",
+    "behat/mink-extension": "*",
+    "behat/mink-browserkit-driver": "*",
+    "behat/mink-selenium2-driver": "*"
+  },
+  "config": {
+    "bin-dir": "bin/"
+  }
+}
+```
+
+* Add phantomJs to your ``behat.yml``
+```yml
+phantomjs:
+  context:
+      class:  'FeatureContext'
+  extensions:
+    Behat\MinkExtension\Extension:
+      goutte: ~
+      selenium2:
+        wd_host: "http://localhost:8643/wd/hub"
+```
+
 * Install the composer.phar
 ```
 php composer.phar install

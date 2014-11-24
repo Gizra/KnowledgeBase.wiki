@@ -35,6 +35,8 @@ Download from [here](http://www.jetbrains.com/phpstorm/).
 
 After installing PHP storm use [these settings](https://docs.google.com/file/d/0B_6QRgJK078kUGdVRzB5TXNQdm8/edit?usp=sharing).
 
+After go to file -> import settings and reload the file.
+
 ##Install drush
 ```
 sudo apt-get install php-pear

@@ -93,5 +93,5 @@ sudo gem install bundler
 sudo apt-get install npm
 gem install bundler
 sudo gem install jekyll
-npm install -g generator-jekyllrb
+sudo npm install -g generator-jekyllrb
 ```

@@ -4,7 +4,9 @@ First install phantomJs.
 * (linux) 
 ```
 sudo apt-get update
-sudo apt-get install build-essential chrpath git-core libssl-dev libfontconfig1-dev libxft-dev
+sudo apt-get install build-essential chrpath libssl-dev libxft-dev
+sudo apt-get install libfreetype6 libfreetype6-dev
+sudo apt-get install libfontconfig1 libfontconfig1-dev
 sudo apt-get install phantomjs
 ```
 
@@ -17,6 +19,17 @@ brew update && brew install phantomjs
 * Activate phantomJs from the terminal in a new tab (This should be kept running with the behat testing).
 ```
 phantomjs --webdriver=8643
+```
+
+* If the phantomJs won't run on linux, please apply the following commands:
+```
+export PHANTOM_JS="phantomjs-1.9.7-linux-x86_64"
+wget https://bitbucket.org/ariya/phantomjs/downloads/$PHANTOM_JS.tar.bz2
+sudo mv $PHANTOM_JS.tar.bz2 /usr/local/share/
+sudo tar xvjf /usr/local/share/$PHANTOM_JS.tar.bz2
+sudo ln -sf /usr/local/share/$PHANTOM_JS/bin/phantomjs /usr/local/share/phantomjs
+sudo ln -sf /usr/local/share/$PHANTOM_JS/bin/phantomjs /usr/local/bin/phantomjs
+sudo ln -sf /usr/local/share/$PHANTOM_JS/bin/phantomjs /usr/bin/phantomjs
 ```
 
 ------------------------

@@ -89,9 +89,14 @@ php composer.phar install
 bin/behat -p phantomjs
 ```
 
-
 If you get this error:
 Drupal\Exception\BootstrapException]                                         
   Unable to determine Drupal core version. Supported versions are 6, 7, and 8.
 
 Check the path of the drupal installation in your new behat.yml.local file.
+
+* In order for the tests to use  ```phantomJs``` - eaxh test must have an ```@javascript``` tag.
+when a test is using ```phantomJs``` you can see it's output on the ```GhostDriver``` in the terminal window.
+```
+
+

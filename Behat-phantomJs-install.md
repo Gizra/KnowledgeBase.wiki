@@ -98,8 +98,8 @@ Drupal\Exception\BootstrapException]
 
 Check the path of the drupal installation in your new behat.yml.local file.
 
-## Testing PhantomJs
-The test must have n ```@javascript``` tag.
-when a test is using ```phantomJs``` you can see it's output on the GhostDriver in the terminal window.
+## Testing with PhantomJs
+The test must have a ```@javascript``` tag.
+When a test is using ```phantomJs``` you can see a log running on the GhostDriver in the terminal window.
 
 

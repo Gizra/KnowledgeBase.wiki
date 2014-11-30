@@ -95,7 +95,9 @@ Drupal\Exception\BootstrapException]
 
 Check the path of the drupal installation in your new behat.yml.local file.
 
-* In order for the tests to use  ```phantomJs``` - eaxh test must have an ```@javascript``` tag.
+* (Using phantomJs)
+```
+The test must have n ```@javascript``` tag.
 when a test is using ```phantomJs``` you can see it's output on the ```GhostDriver``` in the terminal window.
 ```
 

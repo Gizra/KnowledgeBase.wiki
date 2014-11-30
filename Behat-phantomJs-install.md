@@ -86,6 +86,9 @@ php composer.phar install
 
 * Run behat with phantomJS with this command:
 ```
+phantomjs --webdriver=8643
+```
+```
 bin/behat -p phantomjs
 ```
 
@@ -95,10 +98,10 @@ Drupal\Exception\BootstrapException]
 
 Check the path of the drupal installation in your new behat.yml.local file.
 
-* (Using phantomJs)
+## Testing PhantomJs
 ```
 The test must have n ```@javascript``` tag.
-when a test is using ```phantomJs``` you can see it's output on the ```GhostDriver``` in the terminal window.
+when a test is using ```phantomJs``` you can see it's output on the GhostDriver in the terminal window.
 ```
 
 

@@ -28,7 +28,11 @@ sudo /etc/init.d/apache2 reload
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
+For hebrew language:
+sudo apt-get install openjdk-7-jdk icedtea-7-plugin
 ```
+ubuntu java support language:
+https://www.cs.cmu.edu/~help/unix_linux/ubuntu_java.html
 
 ##PHP storm
 Download from [here](http://www.jetbrains.com/phpstorm/).

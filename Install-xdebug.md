@@ -26,7 +26,7 @@ example: ``` Installing '/usr/lib/php5/20090626/xdebug.so'```
 Edit you php.ini field and the next code:
 ```
 [zend_extension]
-zend_extension="/usr/lib/php5/20090626/xdebug.so"
+zend_extension="/usr/lib/php5/20121212/xdebug.so"
 xdebug.remote_enable=1
 xdebug.remote_port=9000
 xdebug.profiler_enable=1

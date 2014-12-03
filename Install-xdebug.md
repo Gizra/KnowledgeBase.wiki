@@ -28,9 +28,10 @@ Edit you php.ini field and the next code:
 [zend_extension]
 zend_extension="/usr/lib/php5/20121212/xdebug.so"
 xdebug.remote_enable=1
-xdebug.remote_port=9000
+xdebug.remote_port=9001
 xdebug.profiler_enable=1
 xdebug.profiler_output_dir="/tmp"
 ```
 
 Restart your apache and you have xDebug install.
+** Make sure PHP Storm is configured with port 9001.

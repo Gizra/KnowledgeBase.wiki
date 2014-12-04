@@ -40,6 +40,7 @@ After go to file -> import settings and reload the file.
 
 ##Install drush
 ```
+apt-get install snmp-mibs-downloader
 sudo apt-get install php-pear
 sudo pear channel-discover pear.drush.org
 sudo pear install drush/drush

@@ -1,0 +1,1 @@
+![Php storm debug configuration](KnowledgeBase/assets/images/PHPstorm_Debug_Configurations_Drush.png)

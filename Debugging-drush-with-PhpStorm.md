@@ -1,1 +1,1 @@
-![Php storm debug configuration](KnowledgeBase/assets/images/PHPstorm_Debug_Configurations_Drush.png)
+![Php storm debug configuration](https://raw.githubusercontent.com/Gizra/KnowledgeBase/master/assets/images/PHPstorm_Debug_Configurations_Drush.png)

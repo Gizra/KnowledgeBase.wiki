@@ -1,1 +1,2 @@
+* Create a new php script configuration the following settings.
 ![Php storm debug configuration](https://raw.githubusercontent.com/Gizra/KnowledgeBase/master/assets/images/PHPstorm_Debug_Configurations_Drush.png)

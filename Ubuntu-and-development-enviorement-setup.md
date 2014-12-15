@@ -16,6 +16,7 @@ sudo apt-get install php5-mysql php5-curl php5-gd php5-idn php-pear php5-imagick
 sudo service apache2 restart
 sudo apt-get install phpmyadmin
 sudo ln -s /etc/phpmyadmin/apache.conf /etc/phpmyadmin/conf.d/phpmyadmin.conf
+sudo ln -s /usr/share/phpmyadmin /var/www/html/phpmyadmin
 
 sudo /etc/init.d/apache2 reload
 ```

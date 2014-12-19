@@ -98,7 +98,8 @@ sudo gem install jekyll
 sudo apt-get install nodejs-legacy
 sudo npm install -g generator-jekyllrb
 ```
-##Install npm && bower && jekyll If you get this error Could not find blankslate-2.1.2.4 in any of the sources (Bundler::GemNotFound) do this
+##Install npm && bower && jekyll if you get this error:
+Could not find blankslate-2.1.2.4 in any of the sources (Bundler::GemNotFound) do this
 ```
 rbenv install 1.9.3-p194
 rbenv rehash # for paranoia's sake

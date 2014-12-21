@@ -109,3 +109,7 @@ gem install --no-ri --no-rdoc bundler
 rbenv rehash # necessary to load up the bundle executable
 bundle --path=vendor/bundle
 ```
+
+#Install Xdebug
+https://github.com/Gizra/KnowledgeBase/wiki/Install-xdebug
+,,,

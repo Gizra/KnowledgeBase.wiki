@@ -112,4 +112,3 @@ bundle --path=vendor/bundle
 
 #Install Xdebug
 https://github.com/Gizra/KnowledgeBase/wiki/Install-xdebug
-,,,

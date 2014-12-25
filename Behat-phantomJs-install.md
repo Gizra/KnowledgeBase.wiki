@@ -46,8 +46,8 @@ cp behat.local.yml.example behat.local.yml
 
 * If you never activated behat before, you need download composer with the following commands:
 ```
-curl http://getcomposer.org/installer | php
 sudo apt-get install curl
+curl http://getcomposer.org/installer | php
 ```
 
 * Add the following dependencies to your ``composer.json``
@@ -84,12 +84,14 @@ phantomjs:
 php composer.phar install
 ```
 
-* Run behat with phantomJS with this command:
-```
-phantomjs --webdriver=8643
-```
+* Run behat with phantomJS using this command:
 ```
 bin/behat -p phantomjs
+```
+
+* Please make sure that your phantomJs is running using:
+```
+phantomjs --webdriver=8643
 ```
 
 If you get this error:

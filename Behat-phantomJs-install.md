@@ -84,14 +84,17 @@ phantomjs:
 php composer.phar install
 ```
 
+## Run behat with PhantomJs
+We need to run in 2 parallel terminals, One for behat and one for phantomJs.
+
+* If your phantomJs is not running still, Open a new terminal tab and run this command:
+```
+phantomjs --webdriver=8643
+```
+
 * Run behat with phantomJS using this command:
 ```
 bin/behat -p phantomjs
-```
-
-* Please make sure that your phantomJs is running using:
-```
-phantomjs --webdriver=8643
 ```
 
 If you get this error:

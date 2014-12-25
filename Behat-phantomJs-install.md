@@ -34,7 +34,7 @@ sudo ln -sf /usr/local/share/$PHANTOM_JS/bin/phantomjs /usr/bin/phantomjs
 
 ------------------------
 
-Second, Install and run behat.
+##Install behat settings.
 
 * We need to activate Behat.
 cd to the behat directory.

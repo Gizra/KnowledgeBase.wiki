@@ -1,5 +1,3 @@
-First install phantomJs.
-
 ## Install phantomJs on local machine.
 * (linux) 
 ```

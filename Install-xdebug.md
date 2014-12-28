@@ -29,7 +29,7 @@ Edit you php.ini field and the next code:
 zend_extension="/usr/lib/php5/20121212/xdebug.so"
 xdebug.remote_enable=1
 xdebug.remote_port=9001
-xdebug.profiler_enable=1
+xdebug.profiler_enable=0
 xdebug.profiler_output_dir="/tmp"
 ```
 

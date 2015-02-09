@@ -66,7 +66,7 @@ ssh-keygen -t rsa
 For more reference see
 [https://help.github.com/articles/generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys).
 
-[http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration] Git global user registration
+[http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration](Git global user registration)
 
 ##Clean URL
 ```

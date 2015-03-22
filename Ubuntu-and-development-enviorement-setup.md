@@ -80,11 +80,12 @@ Add in the end of the file
 </Directory>
 AccessFileName .htaccess
 ```
-Might need to update the defaule site to /var/www:
+Might also need to update the defaule site to ```/var/www```:
 ```
 sudo gedit /etc/apache2/sites-available/000-default.conf
 ```
-Change DocumentRoot from ```/var/www/html``` to ```/var/www```.
+Change ```DocumentRoot``` from ```/var/www/html``` to ```/var/www```.
+
 Then restart apache server:
 
 ```
@@ -96,6 +97,7 @@ sudo service apache2 restart
 sudo apt-get install ruby-full build-essential
 sudo apt-get install rubygems
 sudo gem install sass
+sudo gem install compass
 ```
 
 ##Install npm && bower && jekyll

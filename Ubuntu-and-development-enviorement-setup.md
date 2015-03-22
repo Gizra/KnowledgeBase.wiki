@@ -80,6 +80,13 @@ Add in the end of the file
 </Directory>
 AccessFileName .htaccess
 ```
+Might need to update the defaule site to /var/www:
+```
+sudo gedit /etc/apache2/sites-available/000-default.conf
+```
+Change DocumentRoot from ```/var/www/html``` to ```/var/www```.
+Then restart apache server:
+
 ```
 sudo service apache2 restart
 ```

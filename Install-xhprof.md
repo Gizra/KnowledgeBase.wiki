@@ -1,3 +1,5 @@
+* Update [toturial](https://www.drupal.org/node/946182) on how to install + combined with the xhprof module.
+
 INSTALL DEPENDENCIES
 ```
 apt-get install php5-dev

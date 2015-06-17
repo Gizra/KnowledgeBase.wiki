@@ -23,6 +23,7 @@ make install
 
 EDIT PHP INI FILE
 Edit the PHP inf file and add the next code in the end:
+
 The likely location (ubuntu 14.04) `nano /etc/php5/apache2/php.ini`.
 ```
 [xhprof]

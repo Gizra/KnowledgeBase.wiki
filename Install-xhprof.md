@@ -46,7 +46,9 @@ XHProf URL - http://localhost/xhprof/xhprof_html
 ```
 
 Create a symlink to our xhprof_html folder. So just in case set this:
-`ln -s /usr/share/php/xhprof_html /var/www/html/xhprof_html`
+```
+ln -s /usr/share/php/xhprof_html /var/www/html/xhprof_html
+```
 
 ***
 

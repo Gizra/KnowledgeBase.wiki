@@ -51,4 +51,4 @@ Create a symlink to our xhprof_html folder. So just in case set this:
 ***
 
 Useful articles:
-[drupal.stackexchange.com](reate a symlink to our xhprof_html folder. So just in case set this:  ln -s /usr/share/php/xhprof_html /var/www/xhprof_html)
+[drupal.stackexchange.com](http://drupal.stackexchange.com/questions/88359/install-and-configure-xhprof-ubuntu)

@@ -44,3 +44,11 @@ Go to devel settings and check on enable profile and set the next variables:
 xhprof directory - /var/www/xhprof
 XHProf URL - http://localhost/xhprof/xhprof_html
 ```
+
+Create a symlink to our xhprof_html folder. So just in case set this:
+`ln -s /usr/share/php/xhprof_html /var/www/html/xhprof_html`
+
+***
+
+Useful articles:
+[drupal.stackexchange.com](reate a symlink to our xhprof_html folder. So just in case set this:  ln -s /usr/share/php/xhprof_html /var/www/xhprof_html)

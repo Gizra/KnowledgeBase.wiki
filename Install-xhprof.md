@@ -50,6 +50,11 @@ Create a symlink to our xhprof_html folder. So just in case set this:
 ln -s /usr/share/php/xhprof_html /var/www/html/xhprof_html
 ```
 
+Get graphing functions: 
+```
+sudo apt-get install graphviz
+sudo service apache2 restart
+```
 ***
 
 Useful articles:

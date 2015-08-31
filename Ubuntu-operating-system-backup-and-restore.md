@@ -1,0 +1,1 @@
+https://help.ubuntu.com/community/DriveImaging#Creating_Disc_Images_Using_dd

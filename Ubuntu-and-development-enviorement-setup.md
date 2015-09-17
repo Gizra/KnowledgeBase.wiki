@@ -109,6 +109,8 @@ sudo gem install jekyll
 sudo apt-get install nodejs-legacy
 sudo npm install -g generator-jekyllrb
 sudo npm install -g bower
+sudo npm install -g grunt-cli
+
 ```
 ##Install npm && bower && jekyll if you get this error:
 Could not find blankslate-2.1.2.4 in any of the sources (Bundler::GemNotFound) do this

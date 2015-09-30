@@ -1,5 +1,8 @@
 **Needed components:**  
-Download the latest version of apache solr from http://lucene.apache.org/solr/  
+> Download the latest version of apache solr from http://lucene.apache.org/solr/ 
+
+Download a 4.x version of apache solr from http://archive.apache.org/dist/lucene/solr/4.9.1/
+
 Download the contrib module of apache solr from https://drupal.org/project/apachesolr  
 Extract the apache solr to an easy to remember location(The home folder can be a good idea).  
 We called that **APACHE_SOLR_FOLDER**

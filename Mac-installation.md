@@ -10,3 +10,7 @@
 * copy .bash_profile from this awsome Gist https://gist.github.com/bricel/fbe9c52e8bf4a86a5cbe
 * Textmate 
 * xhprof http://danieldvork.in/xhprof-vs-xdebug-apache-osx/
+```mysql
+sudo mkdir /var/mysql
+sudo ln -s /Applications/MAMP/tmp/mysql/mysql.sock /var/mysql/mysql.sock
+```

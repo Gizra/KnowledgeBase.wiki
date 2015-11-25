@@ -76,7 +76,7 @@ Add 443 virtual host settings, either to the vhosts file: ```/etc/apache2/extra/
 or to your user's apache settings file: ```/etc/apache2/users/itamar.conf```.
 
 
-Add a **443** <VirtualHost> Directive (Change VirtualDocumentRoot according to your sites path).
+Add a **443** <VirtualHost> Directive (Change VirtualDocumentRoot according to your sites path. ```%1``` would be `myhost` if the host is `myhost.local`).
 ```conf
 <VirtualHost *:443>
     VirtualDocumentRoot /Users/itamar/Sites/%1/www

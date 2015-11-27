@@ -40,15 +40,7 @@ After installing PHP storm use [these settings](https://docs.google.com/file/d/0
 After go to file -> import settings and reload the file.
 
 ##Install drush
-```
-sudo apt-get install snmp-mibs-downloader
-sudo apt-get install php-pear
-sudo pear channel-discover pear.drush.org
-sudo pear install drush/drush
-cd /usr/share/php/drush/lib
-sudo wget http://download.pear.php.net/package/Console_Table-1.1.3.tgz
-sudo tar -zxvf Console_Table-1.1.3.tgz
-```
+http://whaaat.com/installing-drush-8-using-composer
 
 ##Creating a php mail server
 ```

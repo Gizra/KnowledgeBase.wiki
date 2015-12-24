@@ -1,4 +1,8 @@
 # Local SSL websites 
+## Ubuntu
+Just follow this:
+https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-14-04
+
 ## OSX
 
 (Adapted from jonathantneal's [gist](https://gist.githubusercontent.com/jonathantneal/774e4b0b3d4d739cbc53/raw/911c825e58c71d5d9520b7f6216093df6d5aef71/README.md))

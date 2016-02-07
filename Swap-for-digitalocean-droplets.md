@@ -1,4 +1,5 @@
-Digital ocean ubuntu droplets are coming without a swap by default. This causes them to crush when they run out of memory. 
+Digital ocean ubuntu droplets are coming without a swap by default. This might cause them to crash when they run out of memory. 
+
 Fix it by adding a swap file:
 
 ```bash

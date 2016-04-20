@@ -39,8 +39,17 @@ After installing PHP storm use [these settings](https://docs.google.com/file/d/0
 
 After go to file -> import settings and reload the file.
 
-##Install drush
-http://whaaat.com/installing-drush-8-using-composer
+##Install Drush 8 using Composer
+First install Composer globally.
+
+```
+$ curl -sS https://getcomposer.org/installer | php
+$ mv composer.phar /usr/local/bin/composer
+$ export PATH="$HOME/.composer/vendor/bin:$PATH"
+$ source ~/.bash_profile
+```
+
+Now that you have Composer working, you can install Drush from the latest HEAD: `$ composer global require drush/drush:dev-master`
 
 ##Creating a php mail server
 ```

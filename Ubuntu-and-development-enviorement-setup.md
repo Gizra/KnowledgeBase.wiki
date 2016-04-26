@@ -33,9 +33,6 @@ sudo apt-get install oracle-java8-installer
 For hebrew language:
 sudo apt-get install openjdk-7-jdk icedtea-7-plugin
 ```
-ubuntu java support language:
-https://www.cs.cmu.edu/~help/unix_linux/ubuntu_java.html
-
 ##PHP storm
 Download from [here](http://www.jetbrains.com/phpstorm/).
 
@@ -57,6 +54,9 @@ Now that you have Composer working, you can install Drush from the latest HEAD: 
 
 ##Creating a php mail server
 ```
+** For ubuntu16 please install first the pear**
+sudo apt install php-pear
+
 sudo pear install mail
 sudo pear install Net_SMTP
 sudo pear install Auth_SASL

@@ -17,6 +17,17 @@ sudo apt-get install php5 libapache2-mod-php5
 sudo apt-get install php5-mysql php5-curl php5-gd php5-idn php-pear php5-imagick php5-imap php5-mcrypt php5-memcache php5-ming php5-ps php5-pspell php5-recode php5-snmp php5-sqlite php5-tidy php5-xmlrpc php5-xsl
 sudo service apache2 restart
 
+**For ubuntu 16**
+udo add-apt-repository ppa:ondrej/php
+
+sudo apt-get update
+
+sudo apt-get install php7.0 php5.6 php5.6-mysql php-gettext php5.6-mbstring php-xdebug libapache2-mod-php5.6 libapache2-mod-php7.0
+Once everything is installed you can switch from php5.6 to php7.0 in this way:
+sudo a2dismod php5.6 ; sudo a2enmod php7.0 ; sudo service apache2 restart
+or from php7.0 to php5.6:
+sudo a2dismod php7.0 ; sudo a2enmod php5.6 ; sudo service apache2 restart 
+
 
 sudo apt-get install phpmyadmin
 sudo ln -s /etc/phpmyadmin/apache.conf /etc/phpmyadmin/conf.d/phpmyadmin.conf

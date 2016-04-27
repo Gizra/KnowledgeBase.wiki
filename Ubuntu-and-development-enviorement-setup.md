@@ -18,7 +18,7 @@ sudo apt-get install php5-mysql php5-curl php5-gd php5-idn php-pear php5-imagick
 sudo service apache2 restart
 
 **For ubuntu 16**
-udo add-apt-repository ppa:ondrej/php
+sudo add-apt-repository ppa:ondrej/php
 
 sudo apt-get update
 

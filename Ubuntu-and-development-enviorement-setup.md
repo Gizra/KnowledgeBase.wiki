@@ -61,7 +61,8 @@ $ export PATH="$HOME/.composer/vendor/bin:$PATH"
 $ source ~/.bash_profile
 ```
 
-Now that you have Composer working, you can install Drush from the latest HEAD: `$ composer global require drush/drush:dev-master`
+Now that you have Composer working, you can install Drush from the latest HEAD: 
+`$ composer global require drush/drush:dev-master`
 
 ##Creating a php mail server
 ```

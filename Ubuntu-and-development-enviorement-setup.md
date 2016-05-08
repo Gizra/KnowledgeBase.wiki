@@ -62,7 +62,18 @@ $ source ~/.bash_profile
 ```
 
 Now that you have Composer working, you can install Drush from the latest HEAD:
-```$ composer global require drush/drush:dev-master```
+
+`$ composer global require drush/drush:dev-master`
+
+Or for version 7:
+
+`$ composer global require drush/drush:7.*` 
+
+####For Ubuntu:
+
+Create *.bash_profile* file (`$ touch ~/.bash_profile`), and copy `export PATH="$HOME/.composer/vendor/bin:$PATH"` to the file.
+
+Now open `$ gedit ~/.bashrc` and source (import) the *.bashrc* file (`source ~/.bash_profile`).
 
 ##Creating a php mail server
 ```

@@ -23,7 +23,7 @@ You'll need the path of the xdebug.so
 which is the path at the end of the log file:   
 example: ``` Installing '/usr/lib/php5/20090626/xdebug.so'```
 
-Edit you php.ini field and the next code:
+Edit your php.ini file and add the following code:
 ```
 [zend_extension]
 zend_extension="/usr/lib/php5/20121212/xdebug.so"
@@ -33,5 +33,5 @@ xdebug.profiler_enable=0
 xdebug.profiler_output_dir="/tmp"
 ```
 
-Restart your apache and you have xDebug install.
+Restart your apache and you have xDebug installed!
 ** Make sure PHP Storm is configured with port 9001.

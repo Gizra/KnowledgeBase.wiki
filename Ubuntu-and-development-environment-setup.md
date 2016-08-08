@@ -27,7 +27,7 @@ Once everything is installed you can switch from php5.6 to php7.0 in this way:
 sudo a2dismod php5.6 ; sudo a2enmod php7.0 ; sudo service apache2 restart
 or from php7.0 to php5.6:
 sudo a2dismod php7.0 ; sudo a2enmod php5.6 ; sudo service apache2 restart 
-
+**End ubuntu 16**
 
 sudo apt-get install phpmyadmin
 sudo ln -s /etc/phpmyadmin/apache.conf /etc/phpmyadmin/conf.d/phpmyadmin.conf

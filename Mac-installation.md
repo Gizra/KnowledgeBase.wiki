@@ -14,3 +14,8 @@
 sudo mkdir /var/mysql
 sudo ln -s /Applications/MAMP/tmp/mysql/mysql.sock /var/mysql/mysql.sock
 ```
+
+If the above not work, try this
+```mysql
+sudo ln -s /Applications/MAMP/Library/bin/mysql /usr/local/bin/mysql
+```

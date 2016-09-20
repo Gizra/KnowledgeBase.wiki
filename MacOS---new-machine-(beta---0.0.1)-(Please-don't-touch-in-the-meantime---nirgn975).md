@@ -4,11 +4,6 @@ MacOS comes with PHP version 5.5 installed. So, first you need to use PHP versio
 sudo ln -s /Applications/MAMP/bin/php/php5.6.10/bin/php /usr/local/bin/php
 ```
 
-Now you have to tell MacOS to load PHP from the new location (the PHP we just downloaded). Open your `~/.bash_profile` and add this line:
-```bash
-export PATH=/usr/local/php5/bin:$PATH
-```
-
 ---
 
 ## .aliases

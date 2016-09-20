@@ -1,7 +1,7 @@
 ## Upgrade terminal PHP version:
-MacOS comes with PHP version 5.5 installed. So, first you need to download and install PHP version 5.6
+MacOS comes with PHP version 5.5 installed. So, first you need to use PHP version 5.6. We'll use MAMP version:
 ```bash
-curl -s http://php-osx.liip.ch/install.sh | bash -s 5.6
+sudo ln -s /Applications/MAMP/bin/php/php5.6.10/bin/php /usr/local/bin/php
 ```
 
 Now you have to tell MacOS to load PHP from the new location (the PHP we just downloaded). Open your `~/.bash_profile` and add this line:

@@ -4,6 +4,12 @@ MacOS comes with PHP version 5.5 installed. So, first you need to use PHP versio
 sudo ln -s /Applications/MAMP/bin/php/php5.6.10/bin/php /usr/local/bin/php
 ```
 
+## MySQL  issues
+```bash
+sudo mkdir /var/mysql
+sudo ln -s /Applications/MAMP/tmp/mysql/mysql.sock /var/mysql/mysql.sock
+```
+
 ---
 
 ## .aliases

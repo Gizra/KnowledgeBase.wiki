@@ -130,24 +130,6 @@ brew install thefuck
 # Update git to the latest version.
 brew install git
 
-# Instal latest version of Python 3.
-brew install python3
-
-# Install pip - python package manager.
-
-
-# Install PostgreSQL.
-brew install postgres
-
-# Install Node.js.
-brew install node
-
-# Install RethinkDB.
-brew install rethinkdb
-
-# Install `electron` command.
-npm install -g electron
-
 # Install `gulp` command.
 npm install -g gulp
 ```

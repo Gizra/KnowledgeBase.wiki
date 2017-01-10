@@ -10,6 +10,9 @@ sudo mkdir /var/mysql
 sudo ln -s /Applications/MAMP/tmp/mysql/mysql.sock /var/mysql/mysql.sock
 ```
 
+## PHPSTORM settings
+https://drive.google.com/file/d/0B_6QRgJK078kVjZpU1d3YTIwZzg/view?usp=sharing
+
 ---
 
 ## .aliases

@@ -1,13 +1,13 @@
 This article provides steps for configuring ubuntu so it will be ready for developing.
 The codes provided below are to be used inside the Terminal.
 
-##Installing git
+## Installing git
 ```
 sudo apt-get install git
 sudo apt-get install git-cola
 ```
 
-##Installing php server
+## Installing php server
 ```
 sudo apt-get install mysql-server mysql-client
 sudo apt-get install apache2
@@ -23,7 +23,9 @@ sudo add-apt-repository ppa:ondrej/php
 sudo apt-get update
 
 sudo apt-get install php7.0 php5.6 php5.6-mysql php-gettext php5.6-mbstring php-xdebug libapache2-mod-php5.6 libapache2-mod-php7.0
+
 Once everything is installed you can switch from php5.6 to php7.0 in this way:
+
 sudo a2dismod php5.6 ; sudo a2enmod php7.0 ; sudo service apache2 restart
 or from php7.0 to php5.6:
 sudo a2dismod php7.0 ; sudo a2enmod php5.6 ; sudo service apache2 restart 

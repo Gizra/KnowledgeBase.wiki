@@ -27,6 +27,7 @@ cd /etc/apache2/
 vi httpd.conf
 ```
 Uncomment the following line (remove #):
+
 `LoadModule php5_module libexec/apache2/libphp5.so`
 
 2. For Apache 2.4:

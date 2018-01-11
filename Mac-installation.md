@@ -19,3 +19,20 @@ If the above not work, try this
 ```mysql
 sudo ln -s /Applications/MAMP/Library/bin/mysql /usr/local/bin/mysql
 ```
+
+Apache configuration:
+1. Enable apache-php module:
+```
+cd /etc/apache2/
+vi httpd.conf
+```
+Uncomment the following line (remove #):
+`LoadModule php5_module libexec/apache2/libphp5.so`
+
+2. For Apache 2.4:
+Uncomment the following line (remove #):
+```
+LoadModule deflate_module libexec/apache2/mod_deflate.so
+LoadModule expires_module libexec/apache2/mod_expires.so
+LoadModule rewrite_module libexec/apache2/mod_rewrite.so
+```

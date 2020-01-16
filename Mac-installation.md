@@ -1,4 +1,4 @@
-* xcode - app store
+* xcode - app store or [use this](https://blog.bobbyallen.me/2014/03/07/how-to-install-git-without-having-to-install-xcode-on-macosx/) instead of using xcode for git.
 * phpstorm from web site.
 * http://brew.sh/ -> ``ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"``
 * MAMP -> ``http://www.mamp.info/en/downloads/``
